@@ -1,0 +1,14 @@
+# Blender backup & legacy/raw files
+*.blend1
+*.blend2
+MeshyBunBun.blend
+bunbun_head_rig.blend
+bunbun_meshy_rig.blend
+
+# Local renders, models & mocap caches
+renders/
+models/
+mocap/
+__pycache__/
+*.pyc
+.DS_Store
