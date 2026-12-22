@@ -3,6 +3,12 @@
 All notable versions of the Bunbun 3D Head Model & Rig follow [Semantic Versioning](https://semver.org/):
 `bunbun_meshy_rig_v<MAJOR>.<MINOR>.<PATCH>.blend`
 
+## [0.2.1] - 2026-12-22
+### Forward-Sealed Lower Lip Over Locked `NewTeeth` (`bunbun_meshy_rig_v0.2.1.blend`)
+- **Locked `NewTeeth` Position**: Restored `NewTeeth` to its exact locked upper-gum placement `(0.0, -0.523, -0.742)`.
+- **Forward Bottom Lip & Chin**: Projected the bottom lip rim and plump chin pad smoothly forward (`-Y`) to meet the front edge of the upper white muzzle, completely hiding `NewTeeth` behind the closed lower lip with zero underbite gap.
+- **Re-aligned Lower Lip & Chin Bones**: Moved `Lip_Lower_C/L/R` and `Chin` bones forward to match the new closed lip profile.
+
 ## [0.2.0] - 2026-12-22
 ### Fully Closed Default Mouth Rest Pose (`bunbun_meshy_rig_v0.2.0.blend`)
 - **Closed Default Rest Pose**: Raised the bottom jaw, lower lip, and chin cleanly up against the underside of the white muzzle so the default rest pose (`Jaw = 0°`) is a smooth, fully closed mouth with zero dark gap.
