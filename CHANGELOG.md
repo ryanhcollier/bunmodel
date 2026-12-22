@@ -3,6 +3,12 @@
 All notable versions of the Bunbun 3D Head Model & Rig follow [Semantic Versioning](https://semver.org/):
 `bunbun_meshy_rig_v<MAJOR>.<MINOR>.<PATCH>.blend`
 
+## [0.2.0] - 2026-12-22
+### Fully Closed Default Mouth Rest Pose (`bunbun_meshy_rig_v0.2.0.blend`)
+- **Closed Default Rest Pose**: Raised the bottom jaw, lower lip, and chin cleanly up against the underside of the white muzzle so the default rest pose (`Jaw = 0°`) is a smooth, fully closed mouth with zero dark gap.
+- **Front Teeth Tucked Inside**: Positioned `NewTeeth` cleanly inside behind the closed lips (`frontmost Y = -0.517`, `lowest Z = -0.699`, still rigidly parented to `Head`), staying hidden when closed and appearing naturally when `Jaw` opens.
+- **Updated Lower-Jaw Rig & Shape Keys**: Re-aligned `Lip_Lower_C/L/R` and `Chin` bones, updated lower-jaw vertex weights for smooth opening, and rebuilt all 5 expression shape keys (`mouthClose`, `mouthFunnel`, `mouthWideEE`, `mouthF_V`, `eyeSquintBelt`) on top of the closed-mouth Basis.
+
 ## [0.1.0] - 2026-12-22
 ### Initial Versioned Release (`bunbun_meshy_rig_v0.1.0.blend`)
 - **Pure-Quad Retopology**: Watertight, simplified `21,430`-quad mesh (`0` open edges, Shrinkwrap-locked to `MeshyBunBun` sculpt) with smoothed head sides and rounded white muzzle profile.

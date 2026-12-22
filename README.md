@@ -4,10 +4,10 @@ Production 3D floating head model, color-blocked plush Cycles fur, and 41-bone f
 
 ## Current Release
 
-- **Version**: `v0.1.0`
-- **Blend File**: `bunbun_meshy_rig_v0.1.0.blend` (0 keyframes, pure-quad watertight mesh, 41 bones + 5 expression shape keys)
+- **Version**: `v0.2.0`
+- **Blend File**: `bunbun_meshy_rig_v0.2.0.blend` (0 keyframes, fully closed default mouth rest pose, pure-quad watertight mesh, 41 bones + 5 expression shape keys)
 
-![Bunbun v0.1.0 All 8 Expressions](docs/v0.1.0_expressions.png)
+![Bunbun v0.2.0 Closed Rest vs Open Jaw](docs/v0.2.0_closed_vs_open.png)
 
 ## Versioning Convention
 
