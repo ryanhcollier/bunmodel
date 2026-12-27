@@ -1,7 +1,21 @@
 # Changelog
 
-All notable versions of the Bunbun 3D Head Model & Rig follow [Semantic Versioning](https://semver.org/):
-`bunbun_meshy_rig_v<MAJOR>.<MINOR>.<PATCH>.blend`
+All notable versions of the **Bun** 3D Head Model & Rig follow [Semantic Versioning](https://semver.org/):
+`bun_rig_v<MAJOR>.<MINOR>.<PATCH>.blend`
+
+## [2.0.0] - 2026-12-26
+### Major Photorealism, 2-Ply Knitted Ski Mask & Volumetric Stage Release (`bun_rig_v2.0.0.blend` & `bun_self_care_v2.0.0.blend`)
+- **Pure-Quad Head, Grounded Tongue & Canine Nose**:
+  - Polished animation-standard quad topology with integrated nose mesh, sculpted canine philtrum split & curved comma nostril slits, grounded 3-bone tongue (zero mesh penetration), +20% elongated ears, and seamless `MouthDepthGrad` mouth-interior shading.
+- **2-Ply Braided Wool Ski Mask (`GN_Bunbun_KnitMask`)**:
+  - Procedural Geometry Nodes 2-ply helically twisted deep jet-black wool weave (`162k` verts, zero back UV seam via dual-wrap `Sample UV Surface`, closed crown point, organic per-stitch tension jitter).
+  - Tighter form-fitting silhouette with trimmed under-mask pink fur (zero yarn piercing) and **hole-centered pink fur wisps** (`8,823` fine strands emerging strictly from open weave holes in organic patches).
+  - Native Cycles hair-curve wool micro-fuzz, surface-welded fray locked to the live post-`CorrectiveSmooth` UV frame, 28-pass soft-knit weight diffusion, and live edge-length & short-stub guards audited across all `875` frames.
+- **Photoreal Face Materials**:
+  - Soft matte-satin darker mottled cobblestone dog nose, slightly rounder glossy pupils (`1.35:1`) with subtle deep-espresso iris rim, wet tear-film sclera, wet papillae tongue, translucent enamel teeth (`IOR 1.62`), and translucent keratin whiskers (`IOR 1.55`).
+- ***Self Care* Performance & Volumetric Ice-Blue God-Rays Stage**:
+  - Demucs vocal isolation + Torchaudio `MMS_FA` phoneme lip-sync (`f14–f888`, `875` frames @ 24fps), beat-locked head nods, relaxed-awake `+78°` upper eyelids, soulful eyes-closed *"beeeee"* tilt-back (`f575–f611`), direct camera eye contact on Bar 1, Bar 3, and extreme close-ups, and handheld single-take 9:16 camera.
+  - Toggleable `Volumetric_Backlight_Stage` with bounded spherical-falloff haze (`Anisotropy = 0.78`), camera-opposite radial-gobo ice-blue backlight, and volume-isolated readable front face fill.
 
 ## [0.2.1] - 2026-12-22
 ### Forward-Sealed Lower Lip Over Locked `NewTeeth` (`bunbun_meshy_rig_v0.2.1.blend`)
