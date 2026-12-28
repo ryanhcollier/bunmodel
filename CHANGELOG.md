@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.10] - 2026-12-27
+### Changed
+- **Backlight Stability (`GodRay_Back_Spot`)**: Replaced baked Euler rotation keyframes (which caused `±π` gimbal flips at frame 641 and 7 other crossings) with a live `TRACK_TO` (`Track_Bun_Head`) constraint aimed at `Bunbun_Rig -> Head`, keeping the spinning volumetric god-ray backlight locked behind Bun on every frame.
+- **Hero Ending Pullback (`f627 → f775`)**: Added a slow 148-frame ease-in-out camera pullback from close-up to centered full-view 9:16 framing (`(0.00, -9.15, 0.05)`, `65 mm`), keeping Bun sharp in focus (`dof.focus_distance` synced) and locking the camera still from `f775` through the end of the timeline.
+- **Workspace & Asset Sync**: Reorganized project into `_3dbun` (`scenes/`, `rigs/`), synced `bun_rig_v2.0.10.blend` and `bun_self_care_v2.0.10.blend` with full HQ Cycles 32-sample settings (`1080×1920`, H.264 + AAC).
+
 All notable versions of the **Bun** 3D Head Model & Rig follow [Semantic Versioning](https://semver.org/):
 `bun_rig_v<MAJOR>.<MINOR>.<PATCH>.blend`
 
