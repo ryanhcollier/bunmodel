@@ -2,6 +2,7 @@
 
 ## [2.0.10] - 2026-12-27
 ### Changed
+- **Wrap-Around God Rays & Cinema Compositor**: Pulled `GodRay_Back_Spot` closer (`1.35 m`, `142°`, `28,000 W`, `0.15 m` radius), shifted `Bunbun_Volumetric_Haze` forward (`Y = -0.75`, `Anisotropy = 0.92`), boosted backlit fur/wool rim sheen, switched to `AgX - Medium High Contrast`, added `Bun_GodRay_Comp` (`Fog Glow` halation → `Color Balance` cinema split grade → subtle `Lens Distortion` chromatic aberration → soft optical vignette → animated 4D 35mm film grain), lifted `Fill_Softbox_R` (`204 W`), and enabled light Cycles motion blur (`shutter = 0.35`).
 - **Backlight Stability (`GodRay_Back_Spot`)**: Replaced baked Euler rotation keyframes (which caused `±π` gimbal flips at frame 641 and 7 other crossings) with a live `TRACK_TO` (`Track_Bun_Head`) constraint aimed at `Bunbun_Rig -> Head`, keeping the spinning volumetric god-ray backlight locked behind Bun on every frame.
 - **Hero Ending Pullback (`f627 → f775`)**: Added a slow 148-frame ease-in-out camera pullback from close-up to centered full-view 9:16 framing (`(0.00, -9.15, 0.05)`, `65 mm`), keeping Bun sharp in focus (`dof.focus_distance` synced) and locking the camera still from `f775` through the end of the timeline.
 - **Workspace & Asset Sync**: Reorganized project into `_3dbun` (`scenes/`, `rigs/`), synced `bun_rig_v2.0.10.blend` and `bun_self_care_v2.0.10.blend` with full HQ Cycles 32-sample settings (`1080×1920`, H.264 + AAC).
